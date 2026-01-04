@@ -1,0 +1,60 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body,
+html {
+  height: 100%;
+  width: 100%;
+  font-family: aeonik;
+}
+
+#main {
+  height: 100%;
+  width: 100%;
+  background-image: url(https://images.unsplash.com/photo-1484542603127-984f4f7d14cb?q=80&w=1930&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D);
+  background-size: cover;
+  background-position: center;
+  position: relative;
+  overflow: hidden;
+}
+
+#nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 40px 50px;
+  color: #000000;
+}
+#nav h2 {
+  font-size: 30px;
+}
+#nav i {
+  font-size: 30px;
+  font-size: 40px;
+  font-weight: 800;
+  color: #000000;
+}
+#full {
+  height: 100%;
+  width: 40%;
+  position: absolute;
+  top: 0;
+  right: 0%;
+  background-color: rgba(255, 255, 255, 0.438);
+  backdrop-filter: blur(50px);
+  padding: 100px 50px;
+}
+
+#full h4 {
+  font-size: 30px;
+  margin: 0px 0px 20px 0px;
+}
+
+#full i {
+  font-size: 40px;
+  position: absolute;
+  top: 5%;
+  right: 5%;
+}
